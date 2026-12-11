@@ -53,23 +53,26 @@
     (when client
       (set client.server_capabilities.semanticTokensProvider nil))))
 
+(local basedpyright_conf
+       {:cmd [:uv :run :basedpyright-langserver :--stdio]
+        :on_attach do_basedpyright_attach
+        :root_dir get_basedpyright_root_dir
+        :settings {:basedpyright {:analysis {:autoSearchPaths true
+                                             :typeCheckingMode :recommended
+                                             :diagnosticMode :workspace
+                                             :reportUnknownParameterType false
+                                             :reportExplicitAny false}}}})
+
 (fn mk_lsp []
   "Setup language servers."
   (let [schemastore (require :schemastore)
         blink (require :blink.cmp)
         servers
-        {:basedpyright
-         {:cmd [:uv :run :basedpyright-langserver :--stdio]
-          :on_attach do_basedpyright_attach
-          :root_dir get_basedpyright_root_dir
-          :settings {:basedpyright {:analysis {:autoSearchPaths true
-                                               :typeCheckingMode :recommended
-                                               :diagnosticMode :workspace
-                                               :reportUnknownParameterType false
-                                               :reportExplicitAny false}}}}
+        {:svelte {}
+         ; :basedpyright basedpyright_conf
          :ruff {:server_capabilities {:hoverProvider false}}
-         :pyrefly {:cmd [:uv :run :pyrefly :lsp]}
-         :svelte {}
+         ; :pyrefly {:cmd [:uv :run :pyrefly :lsp]}
+         :ty {}
          :buf_ls {}
          :pest_ls {}
          :gopls {}

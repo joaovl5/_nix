@@ -8,7 +8,11 @@ in {
     wireguard_key = public_data.wireguard_key.main;
     wireguard_key_vpn = public_data.wireguard_key.vpn;
     wireguard_key_tyrant = public_data.wireguard_key.tyrant;
-    inherit (public_data) emails;
-    inherit (public_data) links;
+    inherit
+      (public_data)
+      emails
+      links
+      details
+      ;
   };
 }

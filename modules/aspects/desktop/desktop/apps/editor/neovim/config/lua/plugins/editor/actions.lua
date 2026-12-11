@@ -64,7 +64,7 @@ do
     local fun_2_auto = name_1_auto.hover
     return fun_2_auto()
   end
-  for __25_auto, attrs_26_auto in ipairs({_15_.event("LspAttach"), _15_.keys(_16_.bind("K", _18_, _16_.desc("Hover"))), _15_.opts({border = "none", wrap = true, multi_server = true, max_width = nil, max_height = nil})}) do
+  for __25_auto, attrs_26_auto in ipairs({_15_.event("LspAttach"), _15_.keys(_16_.bind("K", _18_, _16_.desc("Hover"))), _15_.opts({border = "shadow", wrap = true, multi_server = true, max_width = nil, max_height = nil})}) do
     for key_27_auto, value_28_auto in pairs(attrs_26_auto) do
       spec_24_auto[key_27_auto] = value_28_auto
     end

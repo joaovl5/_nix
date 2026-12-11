@@ -50,7 +50,7 @@
      (event :LspAttach)
      (keys
        (bind :K #(do-req :pretty_hover :hover) (desc :Hover)))
-     (opts {:border :none
+     (opts {:border :shadow
             :wrap true
             :multi_server true
             :max_width nil

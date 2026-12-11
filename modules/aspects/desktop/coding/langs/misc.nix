@@ -21,7 +21,7 @@ _: {
       ##### dependencies
       # keep-sorted start
       imagemagick
-      tree-sitter
+      # tree-sitter
       # keep-sorted end
     ];
   };

@@ -1,7 +1,11 @@
 _: {
-  den.aspects.desktop.homeManager = {pkgs, ...}: {
-    home.packages = with pkgs; [
-      cinny-desktop
+  den.aspects.desktop.homeManager = {
+    inputs,
+    system,
+    ...
+  }: {
+    home.packages = [
+      inputs.sable-next.packages.${system}.sable-desktop
     ];
   };
 }

@@ -18,6 +18,8 @@ _: {
       lazyjournal
 
       clock-rs
+
+      copier
     ];
   };
 }

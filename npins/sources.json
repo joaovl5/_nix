@@ -290,9 +290,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "855961e64057b2315c3dfb017ea1700c2bc81831",
+      "revision": "eee8a35ac3190b589d3abbc79202c78eba81ea19",
       "url": null,
-      "hash": "sha256-U+l9xuiPYLojUeTeavUPltN3zkTwx+bKix2Ssna+t5A="
+      "hash": "sha256-19y4htcVlX0RE1CYdWmrdy4V6i/f+fK2iXlrgBOEwYc="
     },
     "nix-darwin": {
       "type": "Git",
@@ -413,6 +413,23 @@
       "revision": "e87c651ce0e084bc5f15c529d6103c524ee98d64",
       "url": null,
       "hash": "sha256-8vXYZsq9x+1XIXB8c2tBSvQ0qygrwYC9ZKOOfc68apI="
+    },
+    "sable-next": {
+      "type": "GitRelease",
+      "repository": {
+        "type": "Forgejo",
+        "server": "https://git.sable.moe/",
+        "owner": "SableClient",
+        "repo": "sable-next"
+      },
+      "pre_releases": false,
+      "version_upper_bound": null,
+      "release_prefix": null,
+      "submodules": false,
+      "version": "v26.11.5",
+      "revision": "59ad24fc9a652fce8593cbda104dbaa151f0b9aa",
+      "url": "https://git.sable.moe/api/v1/repos/SableClient/sable-next/archive/v26.11.5.tar.gz",
+      "hash": "sha256-e6V3BXjIxynQwloagAL+HRZttEq9NcLU+M9z0ogBmYs="
     },
     "sane-fnlfmt-src": {
       "type": "Git",

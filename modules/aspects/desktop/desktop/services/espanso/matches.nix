@@ -29,49 +29,18 @@
       ## Emails
       (mk_match ";mg" public.emails.google_1 [])
       (mk_match ";mG" public.emails.google_2 [])
+      (mk_match ";ml" public.emails.google_3 [])
       (mk_match ";mo" public.emails.outlook [])
       (mk_match ";ms" public.emails.company [])
       ## Links
       (mk_match ";lg" public.links.github [])
       (mk_match ";ll" public.links.linkedin [])
-
-      ## Coding Snippets - TODO: ^1 move to nvim setup
-
-      (mk_match "!3q" ''"""$|$"""'' [])
-      ### HTML
-      (mk_match "!hd" "<div>$|$</div>" [])
-      ### Python
-      (mk_match "!ps" ''
-        def main() -> None:
-            $|$
-
-        if __name__ == "__main__":
-            main()
-      '' [])
-      (mk_match "!pc" ''
-        class $|$:
-            def __init__(self) -> None:
-                pass
-      '' [])
-      (mk_match "!pf" ''
-        def $|$():
-          pass
-      '' [])
-      (mk_match "!pm" ''
-        match $|$:
-            case _:
-      '' [])
-      (mk_match "!pe" ''
-        try:
-            $|$
-        except Exception as e:
-            pass
-      '' [])
-      (mk_match "!pp" ''print("$|$")'' [])
-      ### Markdown
-      (mk_match "!mp" "[$|$]({{clipb}})" [
-        (mk_var "clipb" "clipboard" {})
-      ])
+      (mk_match ";lw" public.links.website [])
+      ## Other
+      (mk_match ";nn" public.details.a [])
+      (mk_match ";n1" public.details.b [])
+      (mk_match ";n2" public.details.c [])
+      (mk_match ";n3" public.details.d [])
     ];
   };
 }
