@@ -10,9 +10,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "69c5cb42a7dd596027183776d82bf206d732fc91",
-      "url": "https://git.trll.ing/mirrors/affinity-nix/archive/69c5cb42a7dd596027183776d82bf206d732fc91.tar.gz",
-      "hash": "sha256-Uyd6UpHOZ6ly18cIlWz6HBIw5TfV4lCqVpcr01Lzer0="
+      "revision": "eceacd7629fc80a344cbb9b569917fdb8a8fe275",
+      "url": "https://git.trll.ing/mirrors/affinity-nix/archive/eceacd7629fc80a344cbb9b569917fdb8a8fe275.tar.gz",
+      "hash": "sha256-cMHJ/VmyfavX5KscoiMa0rJXagR3wtqu0NIQmyIvvws="
     },
     "all-systems": {
       "type": "Git",
@@ -61,9 +61,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "a876b3fce85cacd14c7ccdf9887bc675bf892b2d",
-      "url": "https://github.com/celler-cache/celler/archive/a876b3fce85cacd14c7ccdf9887bc675bf892b2d.tar.gz",
-      "hash": "sha256-DsLatTGFU8m5ooGWsS2CHmXN4zlcROlTcVv7GJxNoDI="
+      "revision": "561cfc49dd218def6a3dee5e892ba39cb972bb0b",
+      "url": "https://github.com/celler-cache/celler/archive/561cfc49dd218def6a3dee5e892ba39cb972bb0b.tar.gz",
+      "hash": "sha256-qW1Fvyjns/gPMbLJPkLZXO8OAQrNcl4yxI98C8bDfeo="
     },
     "concord": {
       "type": "Git",
@@ -74,9 +74,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "2ad3e105a04be5464807dbdf9891dc8abfbd5d74",
-      "url": "https://github.com/chojs23/concord/archive/2ad3e105a04be5464807dbdf9891dc8abfbd5d74.tar.gz",
-      "hash": "sha256-RvxNXlwCF6ER4crGdAHpc7qFLGGyU92pmfgWVLuF/XM="
+      "revision": "98a44d5975f7219658f371ad4433c61fb2e863a2",
+      "url": "https://github.com/chojs23/concord/archive/98a44d5975f7219658f371ad4433c61fb2e863a2.tar.gz",
+      "hash": "sha256-h43tsdw/ceF8jyxcEcunA2X0rX8cZgl8m0BBhebJ+dI="
     },
     "den": {
       "type": "GitRelease",
@@ -89,10 +89,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.19.0",
-      "revision": "37eb88ce28a9e42d5b367b967a9097030ff4f665",
-      "url": "https://api.github.com/repos/denful/den/tarball/refs/tags/v0.19.0",
-      "hash": "sha256-QTPzBJpxfetqU3u29+tQev8SlAC6EaRvHks0+FHAclY="
+      "version": "v0.20.0",
+      "revision": "12b2146708a7bc96f26604ae6dd4fd1d0c0d4691",
+      "url": "https://api.github.com/repos/denful/den/tarball/refs/tags/v0.20.0",
+      "hash": "sha256-4RqSFoccwakuCWob78d28kUOjuHdhT1TVETLNaX8NdA="
     },
     "deploy-rs": {
       "type": "Git",
@@ -102,9 +102,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "1cec0527bd09074bbee6d4461900ce5d58267217",
+      "revision": "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a",
       "url": null,
-      "hash": "sha256-eINUtQW48bf9G3EYprthHMll8VDKxaXQP52TZFuwMmE="
+      "hash": "sha256-qXGanHYAkL9Jrm1B95Objemsn1XQRIwNNgLMizboyeM="
     },
     "disko": {
       "type": "Git",
@@ -114,22 +114,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "cedd626e11b635470fa6f9fdb8ad79b0075dd7f9",
+      "revision": "e1bafa5eb173b5449fd61e5cb39ec175418fb15e",
       "url": null,
-      "hash": "sha256-3hSJlv8mUVnZPMWK2+CM7a9O+nR6Z4mCh27NfLCmTPc="
-    },
-    "entropy": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "ergohaven",
-        "repo": "entropy"
-      },
-      "branch": "main",
-      "submodules": false,
-      "revision": "88d6a773feaee5a781bed61a58e60464c12af58f",
-      "url": "https://github.com/ergohaven/entropy/archive/88d6a773feaee5a781bed61a58e60464c12af58f.tar.gz",
-      "hash": "sha256-NH1abLUVsGipv5qJBmPNSb1S7ydPFICQhz0HHnnlFFs="
+      "hash": "sha256-wqU68YYaaIq4x24qBe3IrlnOwxrB5DPYrHY2gbDIcWs="
     },
     "fenix": {
       "type": "Git",
@@ -139,9 +126,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "80d8293bfefb921440f3dddb857513fccfc6ced7",
+      "revision": "b04a181d94ed7167ae57a4b2eca5b6b0ca6aa091",
       "url": null,
-      "hash": "sha256-3krL0/+yAzRgUyfC1u1CPzyNwK30tX7d8yfrPl7QVI8="
+      "hash": "sha256-UX9yRMoKPvlbrUMaBx/QOCGiUvKzfy0JgxowDLZWY3A="
     },
     "fennel-ls-nvim-docs": {
       "type": "Git",
@@ -212,9 +199,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "9815bb6d6f0d2b0f748b74ff079516c284631303",
+      "revision": "e268200ef360e38aa34446ee871e1c5c3218513f",
       "url": null,
-      "hash": "sha256-AyRUFXlDeEDmTAP6mHW9+ONV7iO9XZfAHj5wZrnUOnk="
+      "hash": "sha256-mvR4D21zxITorkZWRozxFd4m/dj41w9co1Lhs6LGU10="
     },
     "hjem": {
       "type": "Git",
@@ -226,9 +213,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "8408642aa3035135fa6d70269dc93e0814e2a4f6",
-      "url": "https://git.trll.ing/mirrors/hjem/archive/8408642aa3035135fa6d70269dc93e0814e2a4f6.tar.gz",
-      "hash": "sha256-hmlUXxCk6On7Hrop/TyS3//dgI2BLvaN4TEsOq1ma+Y="
+      "revision": "1b32026163d76a9a4c7825aaf0f1a350babb21d3",
+      "url": "https://git.trll.ing/mirrors/hjem/archive/1b32026163d76a9a4c7825aaf0f1a350babb21d3.tar.gz",
+      "hash": "sha256-Mg1C5oy6BBuDm9rPtVSLp0MtwaAvqhRV6kK5SMXQ1MU="
     },
     "hm": {
       "type": "Git",
@@ -238,9 +225,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "095fef2f265c3c0da4fe315efba8f8a04495ab34",
+      "revision": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
       "url": null,
-      "hash": "sha256-X6xa6sGA7RnJQuZGbFMC+K+KToWAlBDCCjJXfTwEPsw="
+      "hash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY="
     },
     "import-tree": {
       "type": "GitRelease",
@@ -266,9 +253,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "b14f9d18b6d127221bd9f63817a40e1cca2b344b",
+      "revision": "e641f80b4ed274d2eafaadef87d9fa8590edd6a0",
       "url": null,
-      "hash": "sha256-kl4L50m8mMMyQLjH2d46ljtdzR+9vlgpoDmOrpNV/SU="
+      "hash": "sha256-wXvZDH4OY4dFYOuGhD0nlzorXDypJL15cLWxl8DyA7U="
     },
     "musnix": {
       "type": "Git",
@@ -278,9 +265,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "18abb4b12032a1b7040af74cda90d01268d67024",
+      "revision": "bd08173d4865aacb19f131bcdd6e159b1975716b",
       "url": null,
-      "hash": "sha256-IS/JCnL1wIyJK/2vTAvcTr2BSDZrrvWf/GFmcHgjQeU="
+      "hash": "sha256-q2EkieIm+aIHSPPFAoTdWichIOdN6XBlxJ/HY+cBuRA="
     },
     "mysecrets": {
       "type": "Git",
@@ -303,9 +290,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "ff0e21a414d4547183396da1b44a66f2577b65e9",
-      "url": "https://github.com/nix-darwin/nix-darwin/archive/ff0e21a414d4547183396da1b44a66f2577b65e9.tar.gz",
-      "hash": "sha256-+RpTlcdh9KqZ+ZiLkNSTvibQWm935EcIdBzRPCTFsrQ="
+      "revision": "6aeca6d08f214472307be8f701f398307e2d0567",
+      "url": "https://github.com/nix-darwin/nix-darwin/archive/6aeca6d08f214472307be8f701f398307e2d0567.tar.gz",
+      "hash": "sha256-XcOK2DSuA0mAGNEpVyW9cffzc0SqEN7YtWn+FU0zV3A="
     },
     "nix-flatpak": {
       "type": "Git",
@@ -341,9 +328,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "8035dc9a3fcbed25e29e8b0eb3572899d4bd465b",
+      "revision": "8bbadb5c4ccb3e06ce58b8517997c7633db7a51d",
       "url": null,
-      "hash": "sha256-Hgj0GrcPkXD/N6QFgz3i4HPhzObHVVpDsHngy1QVIH4="
+      "hash": "sha256-EYipnmyn3N5VxWUHv4S+xIUsPpXIcX2vTW5LyhNEUhc="
     },
     "nixos-dns": {
       "type": "Git",
@@ -361,8 +348,8 @@
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1105041.885ba4d038f1/nixexprs.tar.xz",
-      "hash": "sha256-RcsCCbI6YtyC9Be5c0XiwLMHJivUaGWSNHjJt0Q3NBE="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1138872.9215894a320d/nixexprs.tar.xz",
+      "hash": "sha256-/x8d4PRON8Hla+QqnVZEWD9ltn1/F8QF506et/fsdSc="
     },
     "nur": {
       "type": "Git",
@@ -372,9 +359,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "89049f7eeaaffd0b8b1022bdaa85785452b83c7a",
+      "revision": "1d83d310793b13f6c5b5aafe05c94b6f0061b55b",
       "url": null,
-      "hash": "sha256-+KizU0Vf1zW4SNyQzwCxpEhJfdR/5c0A479gOb4RPWE="
+      "hash": "sha256-IO0D9zzpAv4gQTA1Ii0lckcrJcksVYucWiZQYfdO/w8="
     },
     "octodns-pihole-src": {
       "type": "Git",
@@ -398,9 +385,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "46a36ea2d79691ae3b031ac9b6d81b6b0452527a",
-      "url": "https://git.trll.ing/lav/oh-my-pi/archive/46a36ea2d79691ae3b031ac9b6d81b6b0452527a.tar.gz",
-      "hash": "sha256-j+TQVWIixArTqeZGMw2GnCFxgOd0jHN5absFbpIQRDU="
+      "revision": "56792665f31964701c165d008aac1b4060144175",
+      "url": "https://git.trll.ing/lav/oh-my-pi/archive/56792665f31964701c165d008aac1b4060144175.tar.gz",
+      "hash": "sha256-7bsNBbZRDmWLGJ7XJ4twL4uFhjs//3qakSiOeI9ClgQ="
     },
     "pihole6api-src": {
       "type": "Git",
@@ -426,10 +413,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v26.11.5",
-      "revision": "59ad24fc9a652fce8593cbda104dbaa151f0b9aa",
-      "url": "https://git.sable.moe/api/v1/repos/SableClient/sable-next/archive/v26.11.5.tar.gz",
-      "hash": "sha256-e6V3BXjIxynQwloagAL+HRZttEq9NcLU+M9z0ogBmYs="
+      "version": "v26.12.3",
+      "revision": "f707103f1fa9357d946a8e1463277c4b37948dab",
+      "url": "https://git.sable.moe/api/v1/repos/SableClient/sable-next/archive/v26.12.3.tar.gz",
+      "hash": "sha256-J88f+frvZQB99vqD3DnMjZ+6In4iaTA2F1mB2VFLhSA="
     },
     "sane-fnlfmt-src": {
       "type": "Git",
@@ -451,16 +438,16 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "60182817ee048ac94b4c68ea76d5ef2e8aac730d",
+      "revision": "c60841d57ffe90c58b845298e873b63cca15afdd",
       "url": null,
-      "hash": "sha256-Y/JIHTnMlOabDfyaSBubWGLDIVGihLEUuoMhFvQKaDo="
+      "hash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc="
     },
     "stable": {
       "type": "Channel",
       "name": "nixos-26.05",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.13297.fa1373130d5a/nixexprs.tar.xz",
-      "hash": "sha256-/qr8f3vHjWsV4coaRfOe8HDdtslsv9MMMGlOSngZ2bQ="
+      "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15807.1a679097240b/nixexprs.tar.xz",
+      "hash": "sha256-T2pT/ISkJj2cLOrETIO63c8Jy2ybw+uZMlVkKvxji30="
     },
     "superpowers": {
       "type": "Git",
@@ -478,15 +465,15 @@
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1105037.1c89083e451e/nixexprs.tar.xz",
-      "hash": "sha256-LOv16TsMYV2/8BUYnhSxHkOASe7es2ORbqMeLlZJ8Hc="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.xz",
+      "hash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE="
     },
     "unstable-small": {
       "type": "Channel",
       "name": "nixos-unstable-small",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable-small/nixos-26.11pre1105978.7ca1b90139e5/nixexprs.tar.xz",
-      "hash": "sha256-htEKXW5hGtq/wpdgSkxT23BfChR1fyC7oaFVmN8vi4w="
+      "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1140371.fcfc24a6d866/nixexprs.tar.xz",
+      "hash": "sha256-Mc+UqDEC2ZFN/KuUiC1jGA0OOvjudImNf4CdXJv5AP0="
     },
     "whisper-overlay": {
       "type": "Git",

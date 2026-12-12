@@ -33,9 +33,7 @@ _: {
         embedding_model = optional "Semantic search embedding model" t.str {};
         dimensions = optional "Semantic search embedding dimensions" t.int {};
       };
-    }) {
-      imports = _: [inputs.hister.nixosModules.hister];
-    } (opts:
+    }) {} (opts:
       o.when opts.enable (let
         base_url = "https://${opts.endpoint.target}.${globals.dns.tld}";
         semantic_search = compact_null_attrs {
@@ -64,9 +62,9 @@ _: {
 
         systemd.services.hister-prepare-env = {
           description = "Prepare Hister environment file";
-          before = ["hister.service"];
-          requiredBy = ["hister.service"];
-          partOf = ["hister.service"];
+          before = ["nogon.service"];
+          requiredBy = ["nogon.service"];
+          partOf = ["nogon.service"];
           serviceConfig = {
             Type = "oneshot";
             RemainAfterExit = true;
@@ -85,7 +83,7 @@ _: {
           };
         };
 
-        services.hister = {
+        services.nogon = {
           enable = true;
           package = hister_pkg;
           user = "hister";

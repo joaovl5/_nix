@@ -1,12 +1,5 @@
 {
-  den.aspects.desktop.nixos = {inputs, ...}: let
-    inherit (inputs) entropy;
-  in {
-    imports = [entropy.nixosModules.default];
-    programs.entropy = {
-      enable = true;
-      ibus.enable = true;
-    };
+  den.aspects.desktop.nixos = {
     i18n.inputMethod = {
       enable = true;
       type = "ibus";

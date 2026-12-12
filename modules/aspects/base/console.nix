@@ -6,11 +6,6 @@ _: {
     ...
   }: let
     inherit (lib) mkOption types;
-    stage1_greeting = ''
-      ${lib.readFile ./console/assets/stage1_greeting.txt}
-
-      (stage 1)
-    '';
     stage2_greeting = ''
       ${lib.readFile ./console/assets/stage2_greeting.txt}
 

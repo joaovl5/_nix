@@ -119,9 +119,7 @@
             jq
             bit-logo
             # azure-cli
-            (openvpn.override {
-              openssl = openssl_legacy;
-            })
+            openvpn
             rnote
 
             # dependencies

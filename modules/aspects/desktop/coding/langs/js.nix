@@ -3,7 +3,6 @@ _: {
     node_pkg = pkgs.nodejs;
   in {
     # programs.npm = {
-    # TODO: ^1
     #   enable = true;
     #   package = node_pkg;
     #   settings = {

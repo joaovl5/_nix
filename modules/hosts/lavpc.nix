@@ -8,4 +8,8 @@
     service-ollama
     desktop
   ];
+  den.aspects.lavpc.nixos = {lib, ...}: {
+    # Let angrr prune system generations before the weekly store GC.
+    nix.gc.options = lib.mkForce "";
+  };
 }

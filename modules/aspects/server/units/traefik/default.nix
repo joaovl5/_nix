@@ -108,6 +108,7 @@
                 websecure = {
                   address = ":443";
                   asDefault = true;
+                  transport.respondingTimeouts.readTimeout = "10m";
                 };
               }
               // mk_entrypoints "tcp" tcp_routes
